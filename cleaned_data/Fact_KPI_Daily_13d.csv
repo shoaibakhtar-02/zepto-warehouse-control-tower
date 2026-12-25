@@ -1,0 +1,326 @@
+PeriodLabel,Bucket,Metric,Value
+30-Jun,Overall,# Orders (Daily Average),1367
+29-Jun,Overall,# Orders (Daily Average),1289
+28-Jun,Overall,# Orders (Daily Average),1525
+27-Jun,Overall,# Orders (Daily Average),1519
+26-Jun,Overall,# Orders (Daily Average),1429
+25-Jun,Overall,# Orders (Daily Average),1371
+24 Jun,Overall,# Orders (Daily Average),1489
+23 Jun,Overall,# Orders (Daily Average),1396
+22 Jun,Overall,# Orders (Daily Average),1284
+21 Jun,Overall,# Orders (Daily Average),1431
+20 Jun,Overall,# Orders (Daily Average),1491
+19 Jun,Overall,# Orders (Daily Average),1289
+18 Jun,Overall,# Orders (Daily Average),1328
+30-Jun,Overall,U2O,5.16
+29-Jun,Overall,U2O,4.8
+28-Jun,Overall,U2O,4.95
+27-Jun,Overall,U2O,5.0599999999999996
+26-Jun,Overall,U2O,5.0199999999999996
+25-Jun,Overall,U2O,4.84
+24 Jun,Overall,U2O,4.7
+23 Jun,Overall,U2O,4.7
+22 Jun,Overall,U2O,4.99
+21 Jun,Overall,U2O,4.84
+20 Jun,Overall,U2O,5.04
+19 Jun,Overall,U2O,5.17
+18 Jun,Overall,U2O,4.96
+30-Jun,OB Speed,PAT (80th Percentile),
+29-Jun,OB Speed,PAT (80th Percentile),
+28-Jun,OB Speed,PAT (80th Percentile),
+27-Jun,OB Speed,PAT (80th Percentile),
+26-Jun,OB Speed,PAT (80th Percentile),
+25-Jun,OB Speed,PAT (80th Percentile),
+24 Jun,OB Speed,PAT (80th Percentile),
+23 Jun,OB Speed,PAT (80th Percentile),
+22 Jun,OB Speed,PAT (80th Percentile),
+21 Jun,OB Speed,PAT (80th Percentile),
+20 Jun,OB Speed,PAT (80th Percentile),
+19 Jun,OB Speed,PAT (80th Percentile),
+18 Jun,OB Speed,PAT (80th Percentile),
+30-Jun,OB Speed,Packing Time,
+29-Jun,OB Speed,Packing Time,
+28-Jun,OB Speed,Packing Time,
+27-Jun,OB Speed,Packing Time,
+26-Jun,OB Speed,Packing Time,
+25-Jun,OB Speed,Packing Time,
+24 Jun,OB Speed,Packing Time,
+23 Jun,OB Speed,Packing Time,
+22 Jun,OB Speed,Packing Time,
+21 Jun,OB Speed,Packing Time,
+20 Jun,OB Speed,Packing Time,
+19 Jun,OB Speed,Packing Time,
+18 Jun,OB Speed,Packing Time,
+30-Jun,OB Speed,Handshake Time,
+29-Jun,OB Speed,Handshake Time,
+28-Jun,OB Speed,Handshake Time,
+27-Jun,OB Speed,Handshake Time,
+26-Jun,OB Speed,Handshake Time,
+25-Jun,OB Speed,Handshake Time,
+24 Jun,OB Speed,Handshake Time,
+23 Jun,OB Speed,Handshake Time,
+22 Jun,OB Speed,Handshake Time,
+21 Jun,OB Speed,Handshake Time,
+20 Jun,OB Speed,Handshake Time,
+19 Jun,OB Speed,Handshake Time,
+18 Jun,OB Speed,Handshake Time,
+30-Jun,OB Speed,Outbound IPP,122
+29-Jun,OB Speed,Outbound IPP,117
+28-Jun,OB Speed,Outbound IPP,115
+27-Jun,OB Speed,Outbound IPP,121
+26-Jun,OB Speed,Outbound IPP,126
+25-Jun,OB Speed,Outbound IPP,120
+24 Jun,OB Speed,Outbound IPP,128
+23 Jun,OB Speed,Outbound IPP,118
+22 Jun,OB Speed,Outbound IPP,123
+21 Jun,OB Speed,Outbound IPP,115
+20 Jun,OB Speed,Outbound IPP,122
+19 Jun,OB Speed,Outbound IPP,121
+18 Jun,OB Speed,Outbound IPP,133
+30-Jun,OB CX,# RTO,23
+29-Jun,OB CX,# RTO,22
+28-Jun,OB CX,# RTO,24
+27-Jun,OB CX,# RTO,23
+26-Jun,OB CX,# RTO,22
+25-Jun,OB CX,# RTO,25
+24 Jun,OB CX,# RTO,21
+23 Jun,OB CX,# RTO,21
+22 Jun,OB CX,# RTO,24
+21 Jun,OB CX,# RTO,22
+20 Jun,OB CX,# RTO,16
+19 Jun,OB CX,# RTO,21
+18 Jun,OB CX,# RTO,20
+30-Jun,OB CX,Manual Packed Orders (%),0.22
+29-Jun,OB CX,Manual Packed Orders (%),0.08
+28-Jun,OB CX,Manual Packed Orders (%),0.2
+27-Jun,OB CX,Manual Packed Orders (%),0.53
+26-Jun,OB CX,Manual Packed Orders (%),
+25-Jun,OB CX,Manual Packed Orders (%),7.0000000000000007E-2
+24 Jun,OB CX,Manual Packed Orders (%),0.27
+23 Jun,OB CX,Manual Packed Orders (%),0.28999999999999998
+22 Jun,OB CX,Manual Packed Orders (%),0.7
+21 Jun,OB CX,Manual Packed Orders (%),0.77
+20 Jun,OB CX,Manual Packed Orders (%),0.4
+19 Jun,OB CX,Manual Packed Orders (%),0.23
+18 Jun,OB CX,Manual Packed Orders (%),0.68
+30-Jun,OB CX,Total Defects (%),3
+29-Jun,OB CX,Total Defects (%),3.41
+28-Jun,OB CX,Total Defects (%),3.73
+27-Jun,OB CX,Total Defects (%),3.1
+26-Jun,OB CX,Total Defects (%),2.8
+25-Jun,OB CX,Total Defects (%),2.85
+24 Jun,OB CX,Total Defects (%),4.7699999999999996
+23 Jun,OB CX,Total Defects (%),4.7300000000000004
+22 Jun,OB CX,Total Defects (%),2.88
+21 Jun,OB CX,Total Defects (%),3.36
+20 Jun,OB CX,Total Defects (%),4.7
+19 Jun,OB CX,Total Defects (%),3.65
+18 Jun,OB CX,Total Defects (%),2.94
+30-Jun,OB CX,DH Defects (%),1.32
+29-Jun,OB CX,DH Defects (%),1.86
+28-Jun,OB CX,DH Defects (%),2.16
+27-Jun,OB CX,DH Defects (%),1.78
+26-Jun,OB CX,DH Defects (%),1.4
+25-Jun,OB CX,DH Defects (%),1.39
+24 Jun,OB CX,DH Defects (%),3.16
+23 Jun,OB CX,DH Defects (%),3.08
+22 Jun,OB CX,DH Defects (%),1.4
+21 Jun,OB CX,DH Defects (%),2.2400000000000002
+20 Jun,OB CX,DH Defects (%),2.82
+19 Jun,OB CX,DH Defects (%),1.63
+18 Jun,OB CX,DH Defects (%),1.81
+30-Jun,OB CX,Missing (%),0.37
+29-Jun,OB CX,Missing (%),0.62
+28-Jun,OB CX,Missing (%),0.92
+27-Jun,OB CX,Missing (%),0.72
+26-Jun,OB CX,Missing (%),0.56000000000000005
+25-Jun,OB CX,Missing (%),0.28999999999999998
+24 Jun,OB CX,Missing (%),0.74
+23 Jun,OB CX,Missing (%),0.86
+22 Jun,OB CX,Missing (%),0.7
+21 Jun,OB CX,Missing (%),0.63
+20 Jun,OB CX,Missing (%),1.07
+19 Jun,OB CX,Missing (%),0.47
+18 Jun,OB CX,Missing (%),0.6
+30-Jun,OB CX,Wrong (%),0.22
+29-Jun,OB CX,Wrong (%),0.85
+28-Jun,OB CX,Wrong (%),0.52
+27-Jun,OB CX,Wrong (%),0.13
+26-Jun,OB CX,Wrong (%),0.49
+25-Jun,OB CX,Wrong (%),0.28999999999999998
+24 Jun,OB CX,Wrong (%),0.81
+23 Jun,OB CX,Wrong (%),0.86
+22 Jun,OB CX,Wrong (%),0.16
+21 Jun,OB CX,Wrong (%),0.7
+20 Jun,OB CX,Wrong (%),0.54
+19 Jun,OB CX,Wrong (%),0.39
+18 Jun,OB CX,Wrong (%),0.45
+30-Jun,OB CX,Expiry (%),7.0000000000000007E-2
+29-Jun,OB CX,Expiry (%),0.16
+28-Jun,OB CX,Expiry (%),7.0000000000000007E-2
+27-Jun,OB CX,Expiry (%),7.0000000000000007E-2
+26-Jun,OB CX,Expiry (%),7.0000000000000007E-2
+25-Jun,OB CX,Expiry (%),0.28999999999999998
+24 Jun,OB CX,Expiry (%),0.4
+23 Jun,OB CX,Expiry (%),0.43
+22 Jun,OB CX,Expiry (%),0.08
+21 Jun,OB CX,Expiry (%),
+20 Jun,OB CX,Expiry (%),0.4
+19 Jun,OB CX,Expiry (%),0.47
+18 Jun,OB CX,Expiry (%),0.3
+30-Jun,OB CX,Crush Damage (%),0.15
+29-Jun,OB CX,Crush Damage (%),0.31
+28-Jun,OB CX,Crush Damage (%),0.13
+27-Jun,OB CX,Crush Damage (%),7.0000000000000007E-2
+26-Jun,OB CX,Crush Damage (%),7.0000000000000007E-2
+25-Jun,OB CX,Crush Damage (%),7.0000000000000007E-2
+24 Jun,OB CX,Crush Damage (%),0.27
+23 Jun,OB CX,Crush Damage (%),0.43
+22 Jun,OB CX,Crush Damage (%),0.08
+21 Jun,OB CX,Crush Damage (%),0.21
+20 Jun,OB CX,Crush Damage (%),0.13
+19 Jun,OB CX,Crush Damage (%),0.08
+18 Jun,OB CX,Crush Damage (%),0.15
+30-Jun,OB CX,Melted (%),0.22
+29-Jun,OB CX,Melted (%),0.08
+28-Jun,OB CX,Melted (%),0.52
+27-Jun,OB CX,Melted (%),0.2
+26-Jun,OB CX,Melted (%),0.14000000000000001
+25-Jun,OB CX,Melted (%),7.0000000000000007E-2
+24 Jun,OB CX,Melted (%),0.2
+23 Jun,OB CX,Melted (%),7.0000000000000007E-2
+22 Jun,OB CX,Melted (%),0.08
+21 Jun,OB CX,Melted (%),0.42
+20 Jun,OB CX,Melted (%),0.34
+19 Jun,OB CX,Melted (%),0.16
+18 Jun,OB CX,Melted (%),
+30-Jun,OB CX,Complete Manual FCC (%),0.28999999999999998
+29-Jun,OB CX,Complete Manual FCC (%),
+28-Jun,OB CX,Complete Manual FCC (%),
+27-Jun,OB CX,Complete Manual FCC (%),7.0000000000000007E-2
+26-Jun,OB CX,Complete Manual FCC (%),
+25-Jun,OB CX,Complete Manual FCC (%),0.15
+24 Jun,OB CX,Complete Manual FCC (%),
+23 Jun,OB CX,Complete Manual FCC (%),0.14000000000000001
+22 Jun,OB CX,Complete Manual FCC (%),0.16
+21 Jun,OB CX,Complete Manual FCC (%),0.14000000000000001
+20 Jun,OB CX,Complete Manual FCC (%),
+19 Jun,OB CX,Complete Manual FCC (%),0.08
+18 Jun,OB CX,Complete Manual FCC (%),0.08
+30-Jun,OB CX,Auto FCC (%),0.28999999999999998
+29-Jun,OB CX,Auto FCC (%),
+28-Jun,OB CX,Auto FCC (%),
+27-Jun,OB CX,Auto FCC (%),7.0000000000000007E-2
+26-Jun,OB CX,Auto FCC (%),
+25-Jun,OB CX,Auto FCC (%),0.15
+24 Jun,OB CX,Auto FCC (%),
+23 Jun,OB CX,Auto FCC (%),0.14000000000000001
+22 Jun,OB CX,Auto FCC (%),0.16
+21 Jun,OB CX,Auto FCC (%),0.14000000000000001
+20 Jun,OB CX,Auto FCC (%),
+19 Jun,OB CX,Auto FCC (%),0.08
+18 Jun,OB CX,Auto FCC (%),0.08
+30-Jun,OB CX,Manual FCC (%),
+29-Jun,OB CX,Manual FCC (%),
+28-Jun,OB CX,Manual FCC (%),
+27-Jun,OB CX,Manual FCC (%),
+26-Jun,OB CX,Manual FCC (%),
+25-Jun,OB CX,Manual FCC (%),
+24 Jun,OB CX,Manual FCC (%),
+23 Jun,OB CX,Manual FCC (%),
+22 Jun,OB CX,Manual FCC (%),
+21 Jun,OB CX,Manual FCC (%),
+20 Jun,OB CX,Manual FCC (%),
+19 Jun,OB CX,Manual FCC (%),
+18 Jun,OB CX,Manual FCC (%),
+30-Jun,OB CX,CAT Defects (%),1.68
+29-Jun,OB CX,CAT Defects (%),1.55
+28-Jun,OB CX,CAT Defects (%),1.57
+27-Jun,OB CX,CAT Defects (%),1.32
+26-Jun,OB CX,CAT Defects (%),1.4
+25-Jun,OB CX,CAT Defects (%),1.46
+24 Jun,OB CX,CAT Defects (%),1.61
+23 Jun,OB CX,CAT Defects (%),1.65
+22 Jun,OB CX,CAT Defects (%),1.48
+21 Jun,OB CX,CAT Defects (%),1.1200000000000001
+20 Jun,OB CX,CAT Defects (%),1.88
+19 Jun,OB CX,CAT Defects (%),2.02
+18 Jun,OB CX,CAT Defects (%),1.1299999999999999
+30-Jun,OB CX,Stale Rotten (%),1.02
+29-Jun,OB CX,Stale Rotten (%),0.78
+28-Jun,OB CX,Stale Rotten (%),0.92
+27-Jun,OB CX,Stale Rotten (%),0.86
+26-Jun,OB CX,Stale Rotten (%),0.98
+25-Jun,OB CX,Stale Rotten (%),0.73
+24 Jun,OB CX,Stale Rotten (%),0.87
+23 Jun,OB CX,Stale Rotten (%),1.07
+22 Jun,OB CX,Stale Rotten (%),0.78
+21 Jun,OB CX,Stale Rotten (%),0.91
+20 Jun,OB CX,Stale Rotten (%),1.54
+19 Jun,OB CX,Stale Rotten (%),0.7
+18 Jun,OB CX,Stale Rotten (%),0.38
+30-Jun,OB CX,Others (%),7.0000000000000007E-2
+29-Jun,OB CX,Others (%),0.08
+28-Jun,OB CX,Others (%),
+27-Jun,OB CX,Others (%),0.53
+26-Jun,OB CX,Others (%),0.14000000000000001
+25-Jun,OB CX,Others (%),0.15
+24 Jun,OB CX,Others (%),0.6
+23 Jun,OB CX,Others (%),0.43
+22 Jun,OB CX,Others (%),0.16
+21 Jun,OB CX,Others (%),0.28000000000000003
+20 Jun,OB CX,Others (%),0.4
+19 Jun,OB CX,Others (%),0.16
+18 Jun,OB CX,Others (%),0.3
+30-Jun,OB CX,# Return Orders,5
+29-Jun,OB CX,# Return Orders,5
+28-Jun,OB CX,# Return Orders,6
+27-Jun,OB CX,# Return Orders,3
+26-Jun,OB CX,# Return Orders,3
+25-Jun,OB CX,# Return Orders,5
+24 Jun,OB CX,# Return Orders,11
+23 Jun,OB CX,# Return Orders,9
+22 Jun,OB CX,# Return Orders,3
+21 Jun,OB CX,# Return Orders,8
+20 Jun,OB CX,# Return Orders,5
+19 Jun,OB CX,# Return Orders,3
+18 Jun,OB CX,# Return Orders,5
+30-Jun,OB CX,# Replacement Orders,2
+29-Jun,OB CX,# Replacement Orders,2
+28-Jun,OB CX,# Replacement Orders,4
+27-Jun,OB CX,# Replacement Orders,4
+26-Jun,OB CX,# Replacement Orders,3
+25-Jun,OB CX,# Replacement Orders,4
+24 Jun,OB CX,# Replacement Orders,9
+23 Jun,OB CX,# Replacement Orders,5
+22 Jun,OB CX,# Replacement Orders,2
+21 Jun,OB CX,# Replacement Orders,1
+20 Jun,OB CX,# Replacement Orders,5
+19 Jun,OB CX,# Replacement Orders,4
+18 Jun,OB CX,# Replacement Orders,8
+30-Jun,Bags,RB Bag Suggested (%),0.28999999999999998
+29-Jun,Bags,RB Bag Suggested (%),0.31
+28-Jun,Bags,RB Bag Suggested (%),0.85
+27-Jun,Bags,RB Bag Suggested (%),0.53
+26-Jun,Bags,RB Bag Suggested (%),3.01
+25-Jun,Bags,RB Bag Suggested (%),7.29
+24 Jun,Bags,RB Bag Suggested (%),13.16
+23 Jun,Bags,RB Bag Suggested (%),22.49
+22 Jun,Bags,RB Bag Suggested (%),25.7
+21 Jun,Bags,RB Bag Suggested (%),26.14
+20 Jun,Bags,RB Bag Suggested (%),27.7
+19 Jun,Bags,RB Bag Suggested (%),25.45
+18 Jun,Bags,RB Bag Suggested (%),27.26
+30-Jun,Bags,RB Bag Scanned (%),0.28999999999999998
+29-Jun,Bags,RB Bag Scanned (%),0.31
+28-Jun,Bags,RB Bag Scanned (%),0.85
+27-Jun,Bags,RB Bag Scanned (%),0.53
+26-Jun,Bags,RB Bag Scanned (%),3.01
+25-Jun,Bags,RB Bag Scanned (%),7.22
+24 Jun,Bags,RB Bag Scanned (%),13.16
+23 Jun,Bags,RB Bag Scanned (%),22.42
+22 Jun,Bags,RB Bag Scanned (%),25.55
+21 Jun,Bags,RB Bag Scanned (%),26.14
+20 Jun,Bags,RB Bag Scanned (%),27.7
+19 Jun,Bags,RB Bag Scanned (%),25.37
+18 Jun,Bags,RB Bag Scanned (%),27.26

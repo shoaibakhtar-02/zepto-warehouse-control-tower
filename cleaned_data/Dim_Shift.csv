@@ -1,0 +1,5 @@
+ShiftKey,ShiftName,TimeWindow,ShiftOrder
+Morning (06-14),Morning Shift,06:00–13:59,1
+Evening (14-22),Evening Shift,14:00–21:59,2
+Night (22-06),Night Shift,22:00–05:59,3
+Unknown,Unknown / No Timestamp,N/A,4

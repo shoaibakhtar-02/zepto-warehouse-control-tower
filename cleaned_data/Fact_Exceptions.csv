@@ -1,0 +1,29 @@
+IssueCategory,Entity,DateRange,ImpactQty,Severity,RelevantKPI,RecommendedAction
+Cycle Count Variance,Lemon (21 audits),2026-06-17..30,166,CRITICAL,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,Lady Finger (4 audits),2026-06-17..30,71,CRITICAL,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,Amul Taaza Toned Fresh Milk | Pouch (5 audits),2026-06-17..30,62,CRITICAL,IRA % / Shrinkage,Verify lot/bin mapping & GRN receiving count
+Cycle Count Variance,Lemon (5 audits),2026-06-17..30,51,CRITICAL,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,Organically Grown Tomato Local (2 audits),2026-06-17..30,44,HIGH,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,Mother Dairy Probiotic Tadka Chach (3 audits),2026-06-17..30,30,HIGH,IRA % / Shrinkage,Verify lot/bin mapping & GRN receiving count
+Cycle Count Variance,Brinjal Small / Nagpur (6 audits),2026-06-17..30,29,HIGH,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,Organically Grown Ginger (3 audits),2026-06-17..30,27,HIGH,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Cycle Count Variance,The Health Factory Zero Maida Whole Wheat  (6 audits),2026-06-17..30,24,HIGH,IRA % / Shrinkage,Verify lot/bin mapping & GRN receiving count
+Cycle Count Variance,Cucumber Green (5 audits),2026-06-17..30,22,HIGH,IRA % / Shrinkage,Daily blind count + produce shrink audit; fix MRP=0 master
+Repeat Bin Mismatch,NBP-L-3-E-1 (22 counts),2026-06-17..30,167,CRITICAL,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-L-11-E-2 (3 counts),2026-06-17..30,68,CRITICAL,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-L-7-D-4 (11 counts),2026-06-17..30,65,CRITICAL,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-K-3-A-2 (5 counts),2026-06-17..30,62,CRITICAL,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-L-11-B-4 (2 counts),2026-06-17..30,44,HIGH,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-K-7-A-4 (12 counts),2026-06-17..30,40,HIGH,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,NBP-L-7-C-1 (8 counts),2026-06-17..30,35,HIGH,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Repeat Bin Mismatch,RIDER-ASSET-BIN (13 counts),2026-06-17..30,35,HIGH,Bin Accuracy %,"Bin freeze, physical recount & slotting review"
+Putaway Discrepancy,Coriander Leaves,2026-05-31..06-30,192,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Putaway Discrepancy,Tomato Local,2026-05-31..06-30,166,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Putaway Discrepancy,Tomato Local,2026-05-31..06-30,159,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Putaway Discrepancy,Tomato Hybrid,2026-05-31..06-30,133,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Putaway Discrepancy,Banana Robusta,2026-05-31..06-30,96,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Putaway Discrepancy,Banana Robusta Baby,2026-05-31..06-30,81,HIGH,Putaway Accuracy %,Dock GRN 2-step scan + vendor debit note review
+Evening Handshake Bottleneck,Hours 20:00–21:59 (AHT 204s vs 106s AM),2026-06-20..30,98,CRITICAL,AHT (+93%) / SLA 10m,Reallocate 2 packers/runners to dispatch staging 7–10 PM
+Inbound Vendor Discrepancy,GZB-FRESH-MH-Afjalpur (3.41% vs 0.85% Dry),2026-05-31..06-30,1771,CRITICAL,Vendor Disc %,Mandatory dock crate-weight verification on fresh arrivals
+Data Quality / Master Gap,142 Fresh Cycle-Count Rows Have MRP = ₹0,2026-06-17..30,142,MEDIUM,MRP Exposure ₹,Populate daily Fresh MRP feed from ERP to track true loss
+Dead Stock / Zero Movement,4392 Sellable SKUs with 0 Sales (18d),2026-06-13..30,8077,MEDIUM,Dead Stock Units,Markdown/liquidation review & reorder block

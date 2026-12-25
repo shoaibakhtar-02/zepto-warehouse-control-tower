@@ -1,0 +1,201 @@
+PeriodLabel,Bucket,Metric,Value
+04-Jul- 28Jun,Overall,# Orders (Daily Average),2903
+27 Jun-21 Jun,Overall,# Orders (Daily Average),10013
+20 Jun-14 Jun,Overall,# Orders (Daily Average),9581
+13 Jun-7 Jun,Overall,# Orders (Daily Average),9898
+6 Jun-31 May,Overall,# Orders (Daily Average),8793
+30 May-24 May,Overall,# Orders (Daily Average),8052
+23 May-17 May,Overall,# Orders (Daily Average),7801
+16 May-10 May,Overall,# Orders (Daily Average),4585
+04-Jul- 28Jun,Overall,U2O,4.88
+27 Jun-21 Jun,Overall,U2O,4.8899999999999997
+20 Jun-14 Jun,Overall,U2O,5.07
+13 Jun-7 Jun,Overall,U2O,4.8600000000000003
+6 Jun-31 May,Overall,U2O,5
+30 May-24 May,Overall,U2O,4.8499999999999996
+23 May-17 May,Overall,U2O,4.67
+16 May-10 May,Overall,U2O,4.24
+04-Jul- 28Jun,OB Speed,PAT (80th Percentile),
+27 Jun-21 Jun,OB Speed,PAT (80th Percentile),
+20 Jun-14 Jun,OB Speed,PAT (80th Percentile),111
+13 Jun-7 Jun,OB Speed,PAT (80th Percentile),95
+6 Jun-31 May,OB Speed,PAT (80th Percentile),121
+30 May-24 May,OB Speed,PAT (80th Percentile),75
+23 May-17 May,OB Speed,PAT (80th Percentile),116
+16 May-10 May,OB Speed,PAT (80th Percentile),45
+04-Jul- 28Jun,OB Speed,Packing Time,
+27 Jun-21 Jun,OB Speed,Packing Time,
+20 Jun-14 Jun,OB Speed,Packing Time,148
+13 Jun-7 Jun,OB Speed,Packing Time,135
+6 Jun-31 May,OB Speed,Packing Time,132
+30 May-24 May,OB Speed,Packing Time,126
+23 May-17 May,OB Speed,Packing Time,129
+16 May-10 May,OB Speed,Packing Time,125
+04-Jul- 28Jun,OB Speed,Handshake Time,
+27 Jun-21 Jun,OB Speed,Handshake Time,
+20 Jun-14 Jun,OB Speed,Handshake Time,97
+13 Jun-7 Jun,OB Speed,Handshake Time,123
+6 Jun-31 May,OB Speed,Handshake Time,125
+30 May-24 May,OB Speed,Handshake Time,176
+23 May-17 May,OB Speed,Handshake Time,125
+16 May-10 May,OB Speed,Handshake Time,401
+04-Jul- 28Jun,OB Speed,Outbound IPP,120
+27 Jun-21 Jun,OB Speed,Outbound IPP,121
+20 Jun-14 Jun,OB Speed,Outbound IPP,125
+13 Jun-7 Jun,OB Speed,Outbound IPP,130
+6 Jun-31 May,OB Speed,Outbound IPP,138
+30 May-24 May,OB Speed,Outbound IPP,140
+23 May-17 May,OB Speed,Outbound IPP,131
+16 May-10 May,OB Speed,Outbound IPP,123
+04-Jul- 28Jun,OB CX,# RTO,47
+27 Jun-21 Jun,OB CX,# RTO,160
+20 Jun-14 Jun,OB CX,# RTO,130
+13 Jun-7 Jun,OB CX,# RTO,116
+6 Jun-31 May,OB CX,# RTO,117
+30 May-24 May,OB CX,# RTO,113
+23 May-17 May,OB CX,# RTO,117
+16 May-10 May,OB CX,# RTO,63
+04-Jul- 28Jun,OB CX,Manual Packed Orders (%),0.14000000000000001
+27 Jun-21 Jun,OB CX,Manual Packed Orders (%),0.28999999999999998
+20 Jun-14 Jun,OB CX,Manual Packed Orders (%),0.55000000000000004
+13 Jun-7 Jun,OB CX,Manual Packed Orders (%),0.62
+6 Jun-31 May,OB CX,Manual Packed Orders (%),0.14000000000000001
+30 May-24 May,OB CX,Manual Packed Orders (%),0.32
+23 May-17 May,OB CX,Manual Packed Orders (%),0.08
+16 May-10 May,OB CX,Manual Packed Orders (%),0.2
+04-Jul- 28Jun,OB CX,Total Defects (%),3.34
+27 Jun-21 Jun,OB CX,Total Defects (%),3.57
+20 Jun-14 Jun,OB CX,Total Defects (%),3.73
+13 Jun-7 Jun,OB CX,Total Defects (%),3.96
+6 Jun-31 May,OB CX,Total Defects (%),4.1100000000000003
+30 May-24 May,OB CX,Total Defects (%),3.23
+23 May-17 May,OB CX,Total Defects (%),3.43
+16 May-10 May,OB CX,Total Defects (%),3.05
+04-Jul- 28Jun,OB CX,DH Defects (%),1.55
+27 Jun-21 Jun,OB CX,DH Defects (%),2.0699999999999998
+20 Jun-14 Jun,OB CX,DH Defects (%),2.16
+13 Jun-7 Jun,OB CX,DH Defects (%),2.52
+6 Jun-31 May,OB CX,DH Defects (%),2.54
+30 May-24 May,OB CX,DH Defects (%),2.29
+23 May-17 May,OB CX,DH Defects (%),2.29
+16 May-10 May,OB CX,DH Defects (%),2.42
+04-Jul- 28Jun,OB CX,Missing (%),0.48
+27 Jun-21 Jun,OB CX,Missing (%),0.69
+20 Jun-14 Jun,OB CX,Missing (%),0.67
+13 Jun-7 Jun,OB CX,Missing (%),0.74
+6 Jun-31 May,OB CX,Missing (%),0.82
+30 May-24 May,OB CX,Missing (%),1.01
+23 May-17 May,OB CX,Missing (%),0.72
+16 May-10 May,OB CX,Missing (%),0.89
+04-Jul- 28Jun,OB CX,Wrong (%),0.48
+27 Jun-21 Jun,OB CX,Wrong (%),0.47
+20 Jun-14 Jun,OB CX,Wrong (%),0.52
+13 Jun-7 Jun,OB CX,Wrong (%),0.28999999999999998
+6 Jun-31 May,OB CX,Wrong (%),0.4
+30 May-24 May,OB CX,Wrong (%),0.32
+23 May-17 May,OB CX,Wrong (%),0.41
+16 May-10 May,OB CX,Wrong (%),0.35
+04-Jul- 28Jun,OB CX,Expiry (%),0.1
+27 Jun-21 Jun,OB CX,Expiry (%),0.21
+20 Jun-14 Jun,OB CX,Expiry (%),0.23
+13 Jun-7 Jun,OB CX,Expiry (%),0.23
+6 Jun-31 May,OB CX,Expiry (%),0.19
+30 May-24 May,OB CX,Expiry (%),0.09
+23 May-17 May,OB CX,Expiry (%),0.04
+16 May-10 May,OB CX,Expiry (%),0.09
+04-Jul- 28Jun,OB CX,Crush Damage (%),0.21
+27 Jun-21 Jun,OB CX,Crush Damage (%),0.16
+20 Jun-14 Jun,OB CX,Crush Damage (%),0.16
+13 Jun-7 Jun,OB CX,Crush Damage (%),0.24
+6 Jun-31 May,OB CX,Crush Damage (%),0.28000000000000003
+30 May-24 May,OB CX,Crush Damage (%),0.2
+23 May-17 May,OB CX,Crush Damage (%),0.18
+16 May-10 May,OB CX,Crush Damage (%),0.22
+04-Jul- 28Jun,OB CX,Melted (%),0.21
+27 Jun-21 Jun,OB CX,Melted (%),0.19
+20 Jun-14 Jun,OB CX,Melted (%),0.17
+13 Jun-7 Jun,OB CX,Melted (%),0.19
+6 Jun-31 May,OB CX,Melted (%),0.3
+30 May-24 May,OB CX,Melted (%),0.16
+23 May-17 May,OB CX,Melted (%),0.21
+16 May-10 May,OB CX,Melted (%),0.35
+04-Jul- 28Jun,OB CX,Complete Manual FCC (%),0.14000000000000001
+27 Jun-21 Jun,OB CX,Complete Manual FCC (%),0.11
+20 Jun-14 Jun,OB CX,Complete Manual FCC (%),0.13
+13 Jun-7 Jun,OB CX,Complete Manual FCC (%),0.37
+6 Jun-31 May,OB CX,Complete Manual FCC (%),0.36
+30 May-24 May,OB CX,Complete Manual FCC (%),0.19
+23 May-17 May,OB CX,Complete Manual FCC (%),0.4
+16 May-10 May,OB CX,Complete Manual FCC (%),7.0000000000000007E-2
+04-Jul- 28Jun,OB CX,Auto FCC (%),0.14000000000000001
+27 Jun-21 Jun,OB CX,Auto FCC (%),0.11
+20 Jun-14 Jun,OB CX,Auto FCC (%),0.06
+13 Jun-7 Jun,OB CX,Auto FCC (%),0.12
+6 Jun-31 May,OB CX,Auto FCC (%),0.09
+30 May-24 May,OB CX,Auto FCC (%),0.09
+23 May-17 May,OB CX,Auto FCC (%),0.05
+16 May-10 May,OB CX,Auto FCC (%),7.0000000000000007E-2
+04-Jul- 28Jun,OB CX,Manual FCC (%),
+27 Jun-21 Jun,OB CX,Manual FCC (%),
+20 Jun-14 Jun,OB CX,Manual FCC (%),0.06
+13 Jun-7 Jun,OB CX,Manual FCC (%),0.25
+6 Jun-31 May,OB CX,Manual FCC (%),0.27
+30 May-24 May,OB CX,Manual FCC (%),0.1
+23 May-17 May,OB CX,Manual FCC (%),0.35
+16 May-10 May,OB CX,Manual FCC (%),
+04-Jul- 28Jun,OB CX,CAT Defects (%),1.79
+27 Jun-21 Jun,OB CX,CAT Defects (%),1.5
+20 Jun-14 Jun,OB CX,CAT Defects (%),1.63
+13 Jun-7 Jun,OB CX,CAT Defects (%),1.44
+6 Jun-31 May,OB CX,CAT Defects (%),1.57
+30 May-24 May,OB CX,CAT Defects (%),0.94
+23 May-17 May,OB CX,CAT Defects (%),1.1399999999999999
+16 May-10 May,OB CX,CAT Defects (%),0.63
+04-Jul- 28Jun,OB CX,Stale Rotten (%),1.07
+27 Jun-21 Jun,OB CX,Stale Rotten (%),0.88
+20 Jun-14 Jun,OB CX,Stale Rotten (%),0.94
+13 Jun-7 Jun,OB CX,Stale Rotten (%),0.92
+6 Jun-31 May,OB CX,Stale Rotten (%),0.9
+30 May-24 May,OB CX,Stale Rotten (%),0.51
+23 May-17 May,OB CX,Stale Rotten (%),0.73
+16 May-10 May,OB CX,Stale Rotten (%),0.26
+04-Jul- 28Jun,OB CX,Others (%),7.0000000000000007E-2
+27 Jun-21 Jun,OB CX,Others (%),0.28999999999999998
+20 Jun-14 Jun,OB CX,Others (%),0.28999999999999998
+13 Jun-7 Jun,OB CX,Others (%),0.41
+6 Jun-31 May,OB CX,Others (%),0.26
+30 May-24 May,OB CX,Others (%),0.4
+23 May-17 May,OB CX,Others (%),0.37
+16 May-10 May,OB CX,Others (%),0.44
+04-Jul- 28Jun,OB CX,# Return Orders,11
+27 Jun-21 Jun,OB CX,# Return Orders,40
+20 Jun-14 Jun,OB CX,# Return Orders,44
+13 Jun-7 Jun,OB CX,# Return Orders,39
+6 Jun-31 May,OB CX,# Return Orders,28
+30 May-24 May,OB CX,# Return Orders,26
+23 May-17 May,OB CX,# Return Orders,33
+16 May-10 May,OB CX,# Return Orders,14
+04-Jul- 28Jun,OB CX,# Replacement Orders,4
+27 Jun-21 Jun,OB CX,# Replacement Orders,31
+20 Jun-14 Jun,OB CX,# Replacement Orders,29
+13 Jun-7 Jun,OB CX,# Replacement Orders,31
+6 Jun-31 May,OB CX,# Replacement Orders,25
+30 May-24 May,OB CX,# Replacement Orders,18
+23 May-17 May,OB CX,# Replacement Orders,23
+16 May-10 May,OB CX,# Replacement Orders,13
+04-Jul- 28Jun,Bags,RB Bag Suggested (%),0.28000000000000003
+27 Jun-21 Jun,Bags,RB Bag Suggested (%),9.83
+20 Jun-14 Jun,Bags,RB Bag Suggested (%),24.66
+13 Jun-7 Jun,Bags,RB Bag Suggested (%),4.72
+6 Jun-31 May,Bags,RB Bag Suggested (%),
+30 May-24 May,Bags,RB Bag Suggested (%),3.71
+23 May-17 May,Bags,RB Bag Suggested (%),23.07
+16 May-10 May,Bags,RB Bag Suggested (%),24.65
+04-Jul- 28Jun,Bags,RB Bag Scanned (%),0.28000000000000003
+27 Jun-21 Jun,Bags,RB Bag Scanned (%),9.7899999999999991
+20 Jun-14 Jun,Bags,RB Bag Scanned (%),24.64
+13 Jun-7 Jun,Bags,RB Bag Scanned (%),4.72
+6 Jun-31 May,Bags,RB Bag Scanned (%),
+30 May-24 May,Bags,RB Bag Scanned (%),3.71
+23 May-17 May,Bags,RB Bag Scanned (%),23.07
+16 May-10 May,Bags,RB Bag Scanned (%),24.62
